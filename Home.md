@@ -6,7 +6,7 @@ At the moment, our work on doc-meta is about basic application functionality.
 
 Our work on application functionality can be grouped into two categories:
 
-**1. User Interface **
+**1. User Interface**
 
 Example questions include:
 
