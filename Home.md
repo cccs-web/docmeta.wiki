@@ -24,7 +24,7 @@ Example questions include:
 ----
 
 
-Next Steps:
+**Next Steps:**
 
 In the future, CCCS would like to extend doc meta to function as an in-built citation management tool.
 
